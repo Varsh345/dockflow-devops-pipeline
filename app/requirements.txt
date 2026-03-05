@@ -1,0 +1,6 @@
+# FastAPI and ASGI server
+fastapi
+uvicorn[standard]
+
+# Prometheus metrics (for future /metrics endpoint)
+prometheus-client

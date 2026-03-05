@@ -1,0 +1,24 @@
+# Git and CI - not needed in image
+.git
+.github
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv
+venv
+env
+
+# IDE and OS
+.idea
+.vscode
+*.md
+!README.md
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
